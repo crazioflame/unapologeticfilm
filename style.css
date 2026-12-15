@@ -1,4 +1,4 @@
-*{box-sizing:border-box}body{margin:0;color:#fff;font:15px/1.7 Helvetica,Arial,sans-serif;background:linear-gradient(#0b0830,#2a0a3a 50%,#701230);min-height:100vh;overflow-wrap:break-word}
+*{box-sizing:border-box}body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(crackle.png) 0 0/900px;opacity:.42}.signup-btn{display:inline-block;padding:12px 34px;background:#e0456f;color:#fff;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}.signup-btn:hover{background:#f05a85}body{margin:0;color:#fff;font:15px/1.7 Helvetica,Arial,sans-serif;background:linear-gradient(#0b0830,#2a0a3a 50%,#701230);min-height:100vh;overflow-wrap:break-word}
 body.index{background:#07041c}.banner{background:#000;text-align:center;padding:14px;font:700 17px Figtree,sans-serif}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 30px;padding:28px 16px;font:13px Figtree,sans-serif;letter-spacing:.25em;text-transform:uppercase}
 .index nav{background:#6c1033}nav a{color:#ffffff80;text-decoration:none}nav a.on,nav a:hover{color:#fff}
