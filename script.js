@@ -1,5 +1,13 @@
 
-document.addEventListener('click',e=>{const d=e.target.closest('.dd');document.querySelectorAll('.dd.open').forEach(x=>{if(x!==d)x.classList.remove('open')});if(d&&e.target.closest('.dd>a')&&matchMedia('(hover:none)').matches){if(!d.classList.contains('open')){e.preventDefault();d.classList.add('open')}}});
+const mq=matchMedia('(max-width:700px)');
+document.addEventListener('click',e=>{
+ const mb=e.target.closest('.menu-btn');
+ if(mb){const n=mb.closest('nav');const o=n.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';return}
+ const d=e.target.closest('.dd');
+ document.querySelectorAll('.dd.open').forEach(x=>{if(x!==d&&!mq.matches)x.classList.remove('open')});
+ if(d&&e.target.closest('.dd>a')&&(mq.matches||matchMedia('(hover:none)').matches)){
+  if(mq.matches||!d.classList.contains('open')){e.preventDefault();d.classList.toggle('open')}}
+});
 
 document.querySelectorAll('.carousel').forEach(function(c){
   var slides=[].slice.call(c.querySelectorAll('.slide')),thumbs=[].slice.call(c.querySelectorAll('.th')),cap=c.querySelector('.cap'),i=0;
