@@ -14,7 +14,7 @@ a{color:#d8b8d0}h1,h2,h3,h4,blockquote,.btn{font-family:Figtree,sans-serif;text-
 footer{display:flex;justify-content:center;gap:24px;padding:30px}
 @media(max-width:700px){main{padding:24px 16px}.row{grid-template-columns:1fr}nav{gap:6px 16px;letter-spacing:.15em;font-size:12px}}
 a.banner{display:block;color:#fff;text-decoration:none}
-.hero{position:relative;height:max(56.25vw,560px);max-height:1100px;background:url(images/fist.webp) center top/cover}
+.hero{position:relative;height:max(56.25vw,560px);max-height:1100px;background:url(fist.webp) center top/cover}
 .hero h1{margin:0;position:absolute;top:44%;left:50%;transform:translateX(-50%);width:min(54%,1100px);min-width:300px}.hero h1 img{width:100%;margin:0}
 .hero p{position:absolute;top:76%;width:100%;margin:0;text-align:center;font:clamp(13px,1.2vw,22px) Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#ffffffb0}
 .index{position:relative}.index nav{position:absolute;left:0;right:0;z-index:1;background:none}
