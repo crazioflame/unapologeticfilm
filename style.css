@@ -38,10 +38,10 @@ footer a{display:grid;place-items:center;width:34px;height:34px;border-radius:50
 .th img{display:block;width:100%;height:100%;margin:0;object-fit:cover}.th.v::after{content:"\25B6";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:13px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:28px 0 8px}
 .filters button{background:none;border:1px solid #ffffff70;color:#fff;border-radius:40px;padding:8px 18px;font:12px Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}.filters button.on{background:#fff;color:#2a0a3a}
-.ev{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;padding:26px 0;border-bottom:1px solid #ffffff25}
-.badge{display:grid;align-content:center;justify-items:center;width:120px;height:90px;border:1px solid #ffffff90;color:#fff;text-decoration:none;font-family:Figtree,sans-serif;text-transform:uppercase}.badge b{font-size:12px;letter-spacing:.18em}.badge span{font-size:28px;line-height:1.1;font-weight:700}.badge:hover{background:#ffffff20}.badge{position:relative;overflow:hidden}.badge img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:6px}
+.ev{display:grid;grid-template-columns:76px minmax(0,1fr);gap:22px;padding:26px 0;border-bottom:1px solid #ffffff25}
+.badge{display:grid;align-content:center;justify-items:center;width:76px;height:76px;border:1px solid #ffffff90;color:#fff;text-decoration:none;font-family:Figtree,sans-serif;text-transform:uppercase}.badge b{font-size:12px;letter-spacing:.18em}.badge span{font-size:28px;line-height:1.1;font-weight:700}.badge:hover{background:#ffffff20}
 .ev h3{margin:0 0 6px;font-size:17px}.ev h3 a{color:#fff;text-decoration:none}.ev h3 a:hover{text-decoration:underline}
 .when,.where{margin:0;font-size:13px;color:#ffffffc8}.desc{margin:10px 0 14px}
 .evlinks{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:12px;margin:0}.btn.sm{margin:0;padding:9px 20px}
 .tag{border:1px solid #ffffff60;border-radius:20px;padding:2px 12px;text-decoration:none;color:#fff}
-@media(max-width:700px){.ev{grid-template-columns:84px minmax(0,1fr);gap:14px}.badge{width:84px;height:64px}.badge span{font-size:22px}.cap{padding:26px 48px 10px}.th{width:56px;height:38px}}
+@media(max-width:700px){.ev{grid-template-columns:58px minmax(0,1fr);gap:14px}.badge{width:58px;height:58px}.badge span{font-size:22px}.cap{padding:26px 48px 10px}.th{width:56px;height:38px}}
