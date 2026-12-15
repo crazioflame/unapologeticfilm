@@ -1,4 +1,6 @@
 
+document.addEventListener('click',e=>{const d=e.target.closest('.dd');document.querySelectorAll('.dd.open').forEach(x=>{if(x!==d)x.classList.remove('open')});if(d&&e.target.closest('.dd>a')&&matchMedia('(hover:none)').matches){if(!d.classList.contains('open')){e.preventDefault();d.classList.add('open')}}});
+
 document.querySelectorAll('.carousel').forEach(function(c){
   var slides=[].slice.call(c.querySelectorAll('.slide')),thumbs=[].slice.call(c.querySelectorAll('.th')),cap=c.querySelector('.cap'),i=0;
   slides.forEach(function(s){s._orig=s.innerHTML});
